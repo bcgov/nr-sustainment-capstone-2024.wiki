@@ -1,4 +1,6 @@
-### This is a high level flowchart for the complete calculation of nutrients to be added for *Berry crops in Vancouver Island*
+## NMP Calculator Flowchart
+
+##### This is a high level flowchart for the complete calculation of nutrients to be added for *Berry crops in Vancouver Island*
 
 NMP Calculator: 
 https://nmp.apps.nrs.gov.bc.ca/
