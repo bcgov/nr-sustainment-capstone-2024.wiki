@@ -7,4 +7,53 @@ https://nmp.apps.nrs.gov.bc.ca/
 
 <!--WORK IN PROGRESS-->
 
-[![](https://mermaid.ink/img/pako:eNptVNtu4jAU_JUjS5W6EnRJuBR4WAkCKWyBXqBVwfBgJaa1NsTIMd22Cf--jp1AYMsDsmfGZ87FcYw87lPURuuA__XeiJAw6y1DUL8OHnHiw5oFdAXl8q9kwhPoYpeIDQzDNRcbIhkPV0bdTSWQDLiQzNsFcido9LNLhWA0AhbCMwk9vnunAoZRQEI_ASd2GQ38CNQOppwFexPJMZE6vg9akEAf6wX0qCQsiHQ24BTVLp7QD6lSMaCrwZs4jQozGskoi32jiQGe0oB6UlMrMNRAU0Oc-j7SSJUQZaUNNfMbH6IdEikGvT1N4VaDo9gRfAsjFsksg9GxOk9RCYyxlhxqM7Kxls2rsUMC1U4i6V4jY0PPq3o30dlKroak-mP6UrS5O83pToP3l2MSqvHovjt8s-WR_GEE91rwEBcEQ8WLQ_8e9EVITccqJcFIkMAU5-uzvmgxzPIcUmimoad4spPqYoQSOiEJPiOWx386didnEnjG-frMwKhfTot8MZ27PDQOcrMoq3KuFQtz_YqzWWiiY2VM5wTu5nD3BHZy2NnnGXSsYxWmkwn0LJw19WzQPSO-sc4n3bOy22UECyuftbZbfWfmUvXxBeyLCvXNWPi4PTftm0OD_0z7menACDr2uWlKFv-L9nfyLXV2LaxXZ8NyjbJrf19HNhS7eFsWtpmldflI01vIwtd8hCbY3Mb9j5QBIzhEu7gwD0MyexNUtd_Fa9Jek7JHBDhE6PiohDZUPWLMV89fnCJLpPLe0CVqq6VPxJ8lWoZ7pSM7yaefoYfaUuxoCe22vmpZj5FXQTZIBQ4ihW5JuOB8k4vUFrVj9IHa1nX9qtmqtSqNar3aqNVL6BO1y9Vm46pZazUqtYZdUVxjX0Jf-rx9ValY9rVl2a26OlVt7v8BsPGveA?type=png)](https://mermaid.live/edit#pako:eNptVNtu4jAU_JUjS5W6EnRJuBR4WAkCKWyBXqBVwfBgJaa1NsTIMd22Cf--jp1AYMsDsmfGZ87FcYw87lPURuuA__XeiJAw6y1DUL8OHnHiw5oFdAXl8q9kwhPoYpeIDQzDNRcbIhkPV0bdTSWQDLiQzNsFcido9LNLhWA0AhbCMwk9vnunAoZRQEI_ASd2GQ38CNQOppwFexPJMZE6vg9akEAf6wX0qCQsiHQ24BTVLp7QD6lSMaCrwZs4jQozGskoi32jiQGe0oB6UlMrMNRAU0Oc-j7SSJUQZaUNNfMbH6IdEikGvT1N4VaDo9gRfAsjFsksg9GxOk9RCYyxlhxqM7Kxls2rsUMC1U4i6V4jY0PPq3o30dlKroak-mP6UrS5O83pToP3l2MSqvHovjt8s-WR_GEE91rwEBcEQ8WLQ_8e9EVITccqJcFIkMAU5-uzvmgxzPIcUmimoad4spPqYoQSOiEJPiOWx386didnEnjG-frMwKhfTot8MZ27PDQOcrMoq3KuFQtz_YqzWWiiY2VM5wTu5nD3BHZy2NnnGXSsYxWmkwn0LJw19WzQPSO-sc4n3bOy22UECyuftbZbfWfmUvXxBeyLCvXNWPi4PTftm0OD_0z7menACDr2uWlKFv-L9nfyLXV2LaxXZ8NyjbJrf19HNhS7eFsWtpmldflI01vIwtd8hCbY3Mb9j5QBIzhEu7gwD0MyexNUtd_Fa9Jek7JHBDhE6PiohDZUPWLMV89fnCJLpPLe0CVqq6VPxJ8lWoZ7pSM7yaefoYfaUuxoCe22vmpZj5FXQTZIBQ4ihW5JuOB8k4vUFrVj9IHa1nX9qtmqtSqNar3aqNVL6BO1y9Vm46pZazUqtYZdUVxjX0Jf-rx9ValY9rVl2a26OlVt7v8BsPGveA)
+```mermaid
+flowchart TD
+    A[Load file] -->|No| B[Farm Information]
+    B --> |Horticultures/Berries in Vancouver Island| C{Fields and Soil}
+    C --> |Add Field| E[Field Details] --> C
+    C --> F[Next]
+
+    F --> G{Soil Tests}
+    G --> H[Select Test] 
+    H --> I[Add Results]
+    I --> J[Soil Test Details]
+    G --> K[Next]
+
+    K --> L{Crop List}
+    L --> |Add crop| M[Crop Details] 
+    M --> Y3{Calculate} --> M
+    Y3 --> N[Add to field] --> 
+    L --> O[Next]
+
+    O --> P(Manure and Compost)
+    P --> Q{Manure and Imports}
+    Q -->|Add Material| S[Material Details]
+    Q --> T[Next]
+    T --> U{Nutrient Analysis}
+    U --> |Add Analysis| V[Analysis Details]
+    U --> X[Next]
+
+    X --> Y(Calculate Nutrients)
+    Y --> Z{Field List}
+    Z --> A1{Field A}
+    Z --> B1{Field B}
+    Z --> C1{Field C}
+
+    A1 --> |Add Manure| D1[Manure Details] 
+    D1 --> G1{Calculate} --> D1
+    G1 --> Z1[Add to Field]
+
+    A1 --> |Add Fertilizer| E1[Fertilizer Details] 
+    E1 --> H1{Calculate} --> E1
+    H1 --> A2[Add to Field]
+    
+    
+    A1 --> |Add Other| F1[Other Details]
+    F1 --> B2[Add to Field]
+
+    Y --> Z2[Next]
+    Z2 --> Y1(Reporting)
+    Y1 --> Y2[Export Report]
+
+  ```
