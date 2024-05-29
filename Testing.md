@@ -15,7 +15,7 @@ FrontEnd uses [Vitest](https://vitest.dev/) as its testing framework due to it b
 -- Out-of-box ESM, TypeScript and JSX support powered by esbuild.
 
 
-## Installation and Startup
+### Installation and Startup
 
 Go to project directory
 
@@ -53,7 +53,7 @@ Create a vitest.config.ts in the root directory of your application.
 > environment: 'jsdom' simulate a browser-like environment in Node.js using jsdom. This is particularly useful for testing web applications as it provides a DOM implementation.
 > setupFiles: './src/tests/setupTests.js' points to a JavaScript file that contains setup code for your tests. Such as configuring global variables, setting up mock functions, or initializing libraries that are required for your test.
 
-## Usage and Example
+### Usage and Example
 
 Testing Health Check Component if it displays *NMP API is Healthy and Ready!* 
 
