@@ -20,7 +20,7 @@ Node.js is an open-source, cross-platform runtime environment that allows develo
 | - Node Package Manager          | It's the world's largest registry. NPM allows devs to reuse and easily share code to manage project dependencies.                               |
 | - Cross-Platform                 | Can be used in any OS, such as Windows, macOS, and Linux                              |
 | - JSON Support                   | Supports JSON for data interchange between servers and clients.                              |
-|
+
 
 #### Alternative Solution
 None.
