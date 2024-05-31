@@ -2,17 +2,17 @@
 
 We have evaluated several testing frameworks and have decided to use different testing framework for both FrontEnd and Backend. FrontEnd uses Vitest and Backend uses Jest. More information about our Architecture Decision will be displayed in [Architectural Decision Log](https://github.com/bcgov/nr-sustainment-capstone-2024/wiki/Architectural-Decision-Log)
 
--- [FrontEnd](#frontend)
--- [BackEnd](#backend)
+* [FrontEnd](#frontend)
+* [BackEnd](#backend)
 
 ## FrontEnd
 FrontEnd uses [Vitest](https://vitest.dev/) as its testing framework due to it being a Vite-Native testing Framework. It is a testing framework that is based on Jest but it reuses Vite's Config and plugins.
 
 ### Why use it?
--- Vitest uses Vite's conig and plugins, making it consistent across the app.
--- It is Jest Compatible
--- It reruns the related changes that you did. For example, changes on a component only triggers the test that is coupled with.
--- Out-of-box ESM, TypeScript and JSX support powered by esbuild.
+* Vitest uses Vite's conig and plugins, making it consistent across the app.
+* It is Jest Compatible
+* It reruns the related changes that you did. For example, changes on a component only triggers the test that is coupled with.
+* Out-of-box ESM, TypeScript and JSX support powered by esbuild.
 
 
 ### Installation and Startup
