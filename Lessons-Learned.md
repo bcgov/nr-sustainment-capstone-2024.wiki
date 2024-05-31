@@ -25,3 +25,33 @@ Once @LocalNewsTV pointed me in this direction, I set Jest to run with dotenv so
 **Lessons learned:**
 - Pay attention to the error context, not just the message itself.
 - Think of what was changed since the error started showing up.
+
+## Frontend
+
+### Another Testing with Jest, but with Frontend! :rocket:
+``author: @Kcaparas``
+
+#### `import.meta.env.` returns undefined. 
+
+**Context:** 
+
+Me and my Co-developer Gui decided to both use Jest on both Frontend and Backend. Without further researching about how Jest works, I've went around and look for some guides on how to install Jest, and how to use it. I've first started creating simple tests such as checking if that context is true! Very simple indeed. Then proceed to mocking axios to fetch data and be able to test if that returned data by axios is exactly `NMP API is healthy and ready!`. However, Jest suite test returned me this error first. ``meta-property is only allowed when the '--module' option is 'es2020', 'es2022', 'esnext', 'system', 'node12', or 'nodenext'.``. After a few configurations and installing jsdom, I got an error of `import.meta.env.` returns undefined when I've console.log it.
+
+**Problem:**
+
+Jest Suite tests fails when trying to test if text appears in the document.
+```typescript
+expect(screen.getByText('NMP API is healthy and ready!')).toBeInTheDocument();
+```
+
+**Troubleshooting:**
+
+After a series of researching and a series of frustration. I've tried configuring a lot of files(too many to discuss everything.) in order to find the correct solution for the Jest Problem for frontend.
+
+**Solution:**
+
+* Used Vitest instead of Jest.
+
+**Lesson Learned:**
+
+* Research further before implementing. You'll lose a valuable amount of time if you fail. However there are good merits on it. Since you learn from your mistakes.
