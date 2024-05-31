@@ -1,6 +1,6 @@
 # Testing
 
-We have evaluated several testing frameworks and have decided to use different testing framework for both FrontEnd and Backend. FrontEnd uses Vitest and Backend uses Jest. More information about our Architecture Decision will be displayed in [Architectural Decision Log](#)
+We have evaluated several testing frameworks and have decided to use different testing framework for both FrontEnd and Backend. FrontEnd uses Vitest and Backend uses Jest. More information about our Architecture Decision will be displayed in [Architectural Decision Log](https://github.com/bcgov/nr-sustainment-capstone-2024/wiki/Architectural-Decision-Log)
 
 -- [FrontEnd](#frontend)
 -- [BackEnd](#backend)
