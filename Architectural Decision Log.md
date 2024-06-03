@@ -7,6 +7,8 @@
 - [React](https://react.dev/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Vitest](https://vitest.dev/)
+- [BC Design Token](https://www2.gov.bc.ca/gov/content/digital/design-system/foundations/design-tokens/developers)
+- [Emotion.sh](https://emotion.sh/docs/introduction)
 
 ---
 
@@ -95,4 +97,39 @@ At first we thought of Jest, but seeing that Jest lacks esm support. We decided 
 As mentioned, Vitest works seamlessly with Vite and uses the configurations that Vite is using. Therefore, we've used this testing framework.
 
 ---
+### BC Design Token
+BC Design Tokens is a concept to maintain consistency across various digital products and services provided by the British Columbia government. Design tokens are a way to ensure uniformity in visual and functional aspects in different platforms.
+<br>
+| Features                        | Description                  |
+| ------------------------------- | ------------------------------
+| - Consistency | Design tokens help maintain a consistent look and feel across all digital properties, ensuring that users have a seamless experience regardless of which service they are using.        |
+| - Scalability           | As the BC government creates new digital services or updates existing ones, design tokens allow for scalable and efficient updates. Changes to the design system can be made in one place and automatically propagate across all services.                  |
+| - Efficiency        | Design tokens streamline the design and development process by providing a single source of truth for design decisions. This reduces redundancy and minimizes the risk of errors.         |
+| - Accessibility            | By using design tokens, the BC government can ensure that all digital products meet accessibility standards. Tokens can define properties like color contrast, font size, and spacing, which are crucial for creating accessible designs.                       |
+| - Flexibility               | Design tokens allow for customization and adaptability. Different departments or services can use the same core tokens but adjust them to fit specific needs or branding guidelines.
+#### Alternative Solution
+None. This is imposed by the Product Owner.
+#### Reasoning
+This is imposed by the Product Owner, so we will incorporate it in the Project. However, we will be referencing the tokens from the figma project that the designer had built.
+
+---
+
+### Emotion.sh
+It is a popular library for writing CSS styles in JavaScript. It allows developers to style applications with a mix of CSS and JavaScript, enabling dynamic and powerful styling capabilities.
+<br>
+| Features                        | Description                  |
+| ------------------------------- | ------------------------------
+| - CSS-in-JS | Emotion allows you to write CSS directly within JavaScript files. This is particularly useful in component-based frameworks like React, where styles can be scoped to individual components.        |
+| - Styled Components           | Emotion supports a styled-components-like API, allowing you to create styled elements using template literals. This makes it easy to define and reuse styled components throughout your application.                  |
+| - CSS Prop        | The css prop is a unique feature in Emotion that allows you to pass styles directly to JSX elements. This can be a more concise and readable way to apply styles.        |
+| - Theming            | Emotion has built-in support for theming, making it straightforward to create and manage themes in your application. Themes can be easily applied and switched dynamically.                      |
+| - Server-Side Rendering (SSR)               | Emotion supports server-side rendering, ensuring that styles are correctly rendered when a page is first loaded. This is crucial for performance and SEO.
+
+#### Alternative Solution
+[styled-components](https://styled-components.com/), it's what we're using in our College Program. But haven't used it to an extent.
+#### Reasoning
+Based on researches, Emotion has faster runtimes than styled-components. Emotion.sh also has a direct styling for css props and smaller bundle size that goes back again to faster runtimes.
+
+---
+
 ## Backend:
