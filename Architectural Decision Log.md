@@ -8,7 +8,7 @@
 - [TypeScript](https://www.typescriptlang.org/)
 - [Vitest](https://vitest.dev/)
 - [BC Design Token](https://www2.gov.bc.ca/gov/content/digital/design-system/foundations/design-tokens/developers)
-- [Emotion.sh](https://emotion.sh/docs/introduction)
+- [Emotion](https://emotion.sh/docs/introduction)
 
 ---
 
@@ -114,7 +114,7 @@ This is imposed by the Product Owner, so we will incorporate it in the Project. 
 
 ---
 
-### Emotion.sh
+### Emotion
 It is a popular library for writing CSS styles in JavaScript. It allows developers to style applications with a mix of CSS and JavaScript, enabling dynamic and powerful styling capabilities.
 <br>
 | Features                        | Description                  |
