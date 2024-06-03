@@ -115,4 +115,37 @@ Testing Health Check Component if it displays *NMP API is Healthy and Ready!*
 ```
 
 ## Backend
--- tba
+
+The Backend uses Jest, which seemed like the most popular testing solution for js/ts testing, which means there is a ton of community articles in support of it's usage and implementation. Since this is new to us, this seemed like as good of a choice as we could make.
+
+### Why use it?
+ Jest will be used for testing all of our endpoints, reinsuring proper implementation. When relying only in manual testing, one might be focused on testing parts of the application while neglecting others. With automated testing, we can ensure every commit checks all the backend endpoints, in a granular level, avoiding pushing bugs. It does add extra work for development, but this is a learning experience and the more tools we learn the better. Also, it might save time from having to go back and find bugs that could be caught with tests. It will also improve overall quality.
+
+ Jest is one of the most popular testing suites for TypeScript and we it seemed to to what we needed in straightforward way.
+
+If you want to know more about Jest, here's a link on how to get started: 
+
+https://jestjs.io/docs/getting-started
+
+### Usage and Example
+
+This is our simplest test, covering our `/health` endpoint:
+
+**/backend/src/test/health.test.ts**
+```TypeScript
+import testRequest from './testRequest';
+
+describe('Test the health path', () => {
+  test('returns status code 200 if healthy', async () => {
+    const res = await testRequest.get('/health');
+
+    expect(res.statusCode).toEqual(200);
+    expect(res.text).toBe('BetterBerries API is healthy and ready!');
+  });
+});
+
+```
+
+Note the test should cover both the status and any data contained in the response. This ensures we're not giving false positives back to requests.
+
+You can execute the test script, running all tests in the backend/src/test directory, with `npm run test`.
