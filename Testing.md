@@ -121,7 +121,7 @@ The Backend uses Jest, which seemed like the most popular testing solution for j
 ### Why use it?
  Jest will be used for testing all of our endpoints, reinsuring proper implementation. When relying only in manual testing, one might be focused on testing parts of the application while neglecting others. With automated testing, we can ensure every commit checks all the backend endpoints, in a granular level, avoiding pushing bugs. It does add extra work for development, but this is a learning experience and the more tools we learn the better. Also, it might save time from having to go back and find bugs that could be caught with tests. It will also improve overall quality.
 
- Jest is one of the most popular testing suites for TypeScript and we did not want to meddle in modern tools without much support. It seemed to to what we needed in a quite straightforward way.
+ Jest is one of the most popular testing suites for TypeScript and we it seemed to to what we needed in straightforward way.
 
 If you want to know more about Jest, here's a link on how to get started: 
 
