@@ -147,3 +147,5 @@ describe('Test the health path', () => {
 ```
 
 Note the test should cover both the status and any data contained in the response. This ensures we're not giving false positives back to requests.
+
+You can execute the test script, running all tests in the backend/src/test directory, with `npm run test`.
