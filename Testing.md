@@ -149,3 +149,29 @@ describe('Test the health path', () => {
 Note the test should cover both the status and any data contained in the response. This ensures we're not giving false positives back to requests.
 
 You can execute the test script, running all tests in the backend/src/test directory, with `npm run test`.
+
+## Husky
+
+We decided to implement Husky for testing, formatting and linting execution upon git hooks. Since it's a pretty thorough test and takes a minute, it's currently triggered by a push hook.
+
+Our repo root is not a node project, so we had to install husky in either frontend or backend. We chose the backend. It switches between the backend and frontend folders to execute the required scripts.
+
+```bash
+cd frontend
+npm run test
+npm run format
+npm run lint
+
+cd ../backend
+npm run test
+npm run format
+npm run lint
+```
+
+This is really cool because we can ensure our code is always formatted, linted and tested before we push it to our remote branches.
+
+Husky Pre-push execution
+<img alt="Husky Prepush execution" src="https://github.com/bcgov/nr-sustainment-capstone-2024/assets/80939533/896dd1e7-6baa-4d41-8c2a-06983b3eb83e" width=100%>
+
+Husky failed execution
+<img alt="Husky Prepush execution failing" src="https://github.com/bcgov/nr-sustainment-capstone-2024/assets/80939533/104fc5d3-c5ee-4a85-a4c3-29dfb50a4921" width=100%> 
