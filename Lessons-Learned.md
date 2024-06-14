@@ -56,9 +56,9 @@ After a series of researching and a series of frustration. I've tried configurin
 
 * Research further before implementing. You'll lose a valuable amount of time if you fail. However there are good merits on it. Since you learn from your mistakes.
 
-## Other
+## Other :books: 
 
-### Writing better Pull Requests
+### Writing better Pull Requests :+1: 
 
 Pull Requests are a great way for our peers to review how we're solving an issue. It can help us catch mistakes early, before code is deployed. It also ensures we are following best practices in coding and holding each other accountable for our contributions.
 
