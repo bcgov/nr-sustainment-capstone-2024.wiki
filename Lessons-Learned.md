@@ -55,3 +55,19 @@ After a series of researching and a series of frustration. I've tried configurin
 **Lesson Learned:**
 
 * Research further before implementing. You'll lose a valuable amount of time if you fail. However there are good merits on it. Since you learn from your mistakes.
+
+## Other
+
+### Writing better Pull Requests
+
+Pull Requests are a great way for our peers to review how we're solving an issue. It can help us catch mistakes early, before code is deployed. It also ensures we are following best practices in coding and holding each other accountable for our contributions.
+
+Long PRs make this process more complicated, adding too much information and context instead of highlighting what's most important about your changes. It also opens up too many loose ends to be fixed in case there are issues in the contribution.   
+
+A good PR should be bite sized, probably under 500 lines of changes, most likely not over a thousand :eyes:. There should be helpful descriptions and all the information necessary for a reviewr to understand the problem to be solved and if it was actually solved.
+
+We should strive to write short, descriptive PRs with clear issues and resolutions. This posture is definitly helpful to achieve better quality code and product.
+
+@GDamaso
+
+________
